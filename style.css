@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+
+    background-size: cover;
+    background-image: url(./images/Su-fundo.png);
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+.h2{
+    font-size: 15px;
+    text-align: center;
+    color: rgb(72, 48, 48);
+    text-shadow: 1px 2px 3px solid #030305;
+}
+
+#card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    height: 600px;
+    width: 700px;
+    
+    border: 10px;
+    background-color: transparent;
+    box-shadow: 2px 2px 5px 1px #373053;
+}
+
+.question p{
+    font-size: 30px;
+    transition: 0.3s;
+    color: rgb(228, 144, 144);
+    
+}
+
+.question p:hover{
+    color: rgb(21, 19, 19);
+    font-size: 35px;
+}
+
+.question {
+    text-align: center;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: bold;
+    gap: 25px;
+}
+
+.buttons{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+}
+
+.btn-yes, .btn-no{
+    padding: 14px 30px;
+    
+
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-yes{
+    border: 10px;
+    background-color: transparent;
+    box-shadow: 2px 2px 5px 1px #373053;
+    transition: 0.3s;
+}
+
+.btn-no{
+    border: 10px;
+    background-color: transparent;
+    box-shadow: 2px 2px 5px 1px #373053;
+    transition: 0.3s;
+}
+
+.btn-yes:hover{
+    background-color: green;
+    color: white;
+}
+
+.btn-no:hover{
+    background-color: red;
+    color: rgb(255, 255, 255);
+}
+
+.answer{
+    display: none;
+}
+
+.answer{
+    font-size: 48px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: blue;
+    text-shadow: 1px 1px;
+}
+
+@media screen {
+    #card{
+        height: 400px;
+        width: 400px;
+    }
+}
